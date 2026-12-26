@@ -1,4 +1,4 @@
-FROM amazon/aws-cli:latest@sha256:4a1a668837d5f97ced202e03827da1bc0b48cda946be89909cd7a02023f62921 AS awscli
+FROM amazon/aws-cli:latest@sha256:907b541299a1205cec6fb80ac7c4aec3c7bff7159b1cf5e2241a03fe253e60a1 AS awscli
 FROM debian:13@sha256:db311a288aef4e4e0a3c2c1de9a948150774c7a16ac449fc117c899faff8902c AS base
 
 # github metadata
